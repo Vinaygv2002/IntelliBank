@@ -144,8 +144,7 @@ GitHub: [Vinaygv2002](https://github.com/Vinaygv2002)
 Repository: [IntelliBank](https://github.com/Vinaygv2002/IntelliBank)
 
 ## 🙏 Acknowledgement
-
-This project is based on and customized from the original Banking Portal API repository by [abhi9720](https://github.com/abhi9720/BankingPortal-API). Refer to the original repository for project history and updates.
+efer to the original repository for project history and updates.
 
 Original API Documentation: [Banking Portal API Wiki](https://github.com/abhi9720/BankingPortal-API/wiki)
 
